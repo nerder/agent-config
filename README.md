@@ -18,6 +18,22 @@ ln -s "$PWD/CLAUDE.md" ~/.gemini/GEMINI.md
 ln -s "$PWD/rules/working-methods.md" ~/.claude/rules/working-methods.md
 ```
 
+The global PR rule loads the shared Greptile policy from the following
+location. Link it once for all three agents. If the skill is already
+installed, check the existing copy before changing it.
+
+```sh
+mkdir -p ~/.agents/skills ~/.claude/skills ~/.gemini/config/skills
+for dir in ~/.agents/skills ~/.claude/skills ~/.gemini/config/skills; do
+  target="$dir/greptile-policy"
+  if [ -e "$target" ] || [ -L "$target" ]; then
+    echo "Keeping existing $target"
+    continue
+  fi
+  ln -s "$PWD/skills/greptile-policy" "$target"
+done
+```
+
 Review changes before updating a linked checkout. Local edits affect future sessions.
 Keep personal memory, credentials and session transcripts outside version control.
 
