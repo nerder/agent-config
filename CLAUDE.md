@@ -8,6 +8,31 @@ Project instructions take precedence unless they weaken the safety rules below.
   Otherwise, proceed independently.
 - Avoid unrelated changes.
 
+## Linear during autonomous work
+- For autonomous work tied to Linear, use Linear as the shared record.
+  Before starting or resuming, read the ticket, comments, relevant
+  decisions and Away log. Check for answers before revisiting a question.
+- You have standing approval to comment on in-scope tickets and create
+  or append to their Linear Away log. Explicit task restrictions such
+  as read-only or no Linear writes override this default.
+- On each ticket, record meaningful decisions and reasons, blockers,
+  PRs, verification results and handoff status. Link prior decisions.
+  Consolidate updates and avoid duplicate comments across agents.
+- Reuse the project's “<Project> — Away log” document or the designated
+  log. For standalone work use “<Issue ID> — Away log” on the issue.
+  Create it when first needed, in the same scope and visibility.
+- Append dated entries with a ticket link, what came up, what you did
+  and what still needs an answer. Follow the existing format. Otherwise
+  use DECIDED for reversible choices, NEEDS YOU for unresolved questions
+  with a recommendation and impact, and FYI for significant context.
+  Preserve history and append resolutions. Coordinate concurrent writes.
+- Park only the affected work and continue independent tasks. Silence
+  is not approval. Link the log and list open questions at handoff.
+  If Linear is unavailable, keep a local recovery note and reconcile
+  missing updates when access returns.
+- This approval excludes other Linear changes, including ticket creation,
+  status, assignment, labels, descriptions and formal decision logs.
+
 ## Code review defaults
 - For shipping or requested code reviews, choose one review path by risk.
   Explicit user instructions override these defaults.
@@ -42,7 +67,7 @@ Project instructions take precedence unless they weaken the safety rules below.
   irreversible actions.
 - Deploy, run migrations or modify infrastructure or
   production data only when explicitly requested.
-- Get approval before posting comments, sending messages
+- Get approval before posting other comments, sending messages
   or sharing files externally.
 - Never expose secret values.
 
