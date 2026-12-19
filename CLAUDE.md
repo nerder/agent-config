@@ -13,6 +13,10 @@ Project instructions take precedence unless they weaken the safety rules below.
   boundaries, including on resume. Without a filter, choose eligible
   work by dependency, milestone order and priority. Run ship once per
   ticket and continue independent work until ready or blocked.
+- Reconstruct each ticket from Linear and repository evidence. Keep
+  previous worker conversations out of the handoff. For complex projects
+  review the relevant specification before affected work starts. Reuse
+  unchanged design approvals and still review the implementation.
 - For a single delivery request use ship directly. Keep any authorized
   helpers inside that ticket. Reviewers stay read-only. Ship owns the
   push, PR and checks. Follow the target repository's Greptile policy.
@@ -48,6 +52,11 @@ Project instructions take precedence unless they weaken the safety rules below.
 - For shipping or requested code reviews, choose one review path by risk.
   Explicit user instructions override these defaults.
 - Low risk (docs, cosmetic edits, simple cleanup) gets self-review.
+- For independent spec and code reviews, use fresh read-only sessions
+  with no inherited conversation, author reasoning or peer verdicts.
+  Supply requirements, sources, the artifact and proof. On recheck add
+  only that reviewer's findings and the delta. Report unavailable
+  isolation as missing coverage.
 - Medium risk (ordinary behavior changes) and explicit review-loop
   requests always use Gemini 4 Neon as the independent read-only
   reviewer in review-loop, including any recheck. Use a separate
