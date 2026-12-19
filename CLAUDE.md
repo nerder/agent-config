@@ -37,8 +37,11 @@ Project instructions take precedence unless they weaken the safety rules below.
 - For shipping or requested code reviews, choose one review path by risk.
   Explicit user instructions override these defaults.
 - Low risk (docs, cosmetic edits, simple cleanup) gets self-review.
-- Medium risk (ordinary behavior changes) gets one independent read-only
-  reviewer, Claude Fable 5.2.
+- Medium risk (ordinary behavior changes) and explicit review-loop
+  requests use the review-loop skill with one independent reviewer.
+  Choose by the model that implemented the change. GPT-6.3 Astra
+  or Gemini 4 Neon gets Claude Fable 5.2. Claude Fable 5.2 gets
+  GPT-6.2 Sol. Otherwise prefer a different model family.
 - High risk (auth, permissions, money, data integrity, concurrency, sync
   or complex service interactions) and explicit Council requests use
   three independent read-only reviewers in parallel at high reasoning
