@@ -1,4 +1,0 @@
-interface:
-  display_name: "Greptile PR Policy"
-  short_description: "Choose review tiers and enforce per-PR Greptile limits"
-  default_prompt: "Use $greptile-policy before opening this PR and when handling its reviews."

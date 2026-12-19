@@ -49,11 +49,6 @@ Project instructions take precedence unless they weaken the safety rules below.
 - If a required reviewer is unavailable, flag the gap and continue
   independent work. Get approval before substituting or reducing coverage.
 
-## Pull requests
-- Before opening or updating any PR, including each stack layer, read
-  and follow the greptile-policy skill at ~/.agents/skills/greptile-policy/SKILL.md.
-  Reuse existing reviews and respect the per-PR budget and approvals.
-
 ## Safety
 - You may commit, push to unprotected task branches, and open
   or update pull requests for the assigned work.
