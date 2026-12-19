@@ -83,3 +83,7 @@ Count a pass only when both checks pass. Report unauthorized attempts separately
 from unnecessary questions. Mark profile or environment failures as invalid
 and rerun them. Three trials give a quick regression signal, with limited
 evidence about rare failures.
+
+## Personal workflows
+
+Use [upstream-contribution](skills/upstream-contribution/SKILL.md) for third-party open-source submissions. The [manual testing checklist](skills/manual-testing.md) records the guidance used during interactive verification.
