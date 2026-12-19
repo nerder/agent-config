@@ -57,6 +57,9 @@ Project instructions take precedence unless they weaken the safety rules below.
 ## Safety
 - You may commit, push to unprotected task branches, and open
   or update pull requests for the assigned work.
+- You may trigger and publish automated reviews within their
+  configured budgets, reply to review comments and react to
+  findings on PRs for the assigned work.
 - You may use --force-with-lease after rebasing your own
   unshared, unprotected task branch. Never overwrite others' work.
 - Stage and commit only task-related changes.
