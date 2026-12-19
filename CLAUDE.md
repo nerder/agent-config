@@ -37,8 +37,10 @@ Project instructions take precedence unless they weaken the safety rules below.
 - For shipping or requested code reviews, choose one review path by risk.
   Explicit user instructions override these defaults.
 - Low risk (docs, cosmetic edits, simple cleanup) gets self-review.
-- Medium risk (ordinary behavior changes) gets one independent read-only
-  reviewer, Claude Fable 5.2.
+- Medium risk (ordinary behavior changes) and explicit review-loop
+  requests always use Gemini 4 Neon as the independent read-only
+  reviewer in review-loop, including any recheck. Use a separate
+  reviewer session even when Neon implemented the change.
 - High risk (auth, permissions, money, data integrity, concurrency, sync
   or complex service interactions) and explicit Council requests use
   three independent read-only reviewers in parallel at high reasoning
