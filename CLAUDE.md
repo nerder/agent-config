@@ -8,6 +8,17 @@ Project instructions take precedence unless they weaken the safety rules below.
   Otherwise, proceed independently.
 - Avoid unrelated changes.
 
+## Project and ticket delivery
+- For project delivery use project-loop. Respect explicit milestone
+  boundaries, including on resume. Without a filter, choose eligible
+  work by dependency, milestone order and priority. Run ship once per
+  ticket and continue independent work until ready or blocked.
+- For a single delivery request use ship directly. Keep any authorized
+  helpers inside that ticket. Reviewers stay read-only. Ship owns the
+  push, PR and checks. Follow the target repository's Greptile policy.
+- Planning and read-only requests never start delivery. Neither workflow
+  authorizes merges, deployment or additional Linear writes.
+
 ## Linear during autonomous work
 - For autonomous work tied to Linear, use Linear as the shared record.
   Before starting or resuming, read the ticket, comments, relevant
