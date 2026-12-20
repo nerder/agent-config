@@ -2,7 +2,24 @@
 
 My global instructions for Claude Code, Codex and Antigravity live in
 [CLAUDE.md](CLAUDE.md). Claude also loads [working methods](rules/working-methods.md).
-The [previous](https://github.com/nerder/agent-config/tree/previous) tag preserves the longer version for comparison.
+The [previous](https://github.com/nerder/agent-config/tree/previous) tag preserves an earlier version for comparison.
+
+## On-demand preferences
+
+All three agents share two files under `~/.agents/preferences/`. The global
+rules direct the agent to read only the relevant file. Keep these out of
+automatically loaded rules and startup imports.
+
+- [Linear](preferences/linear.md) applies when starting or resuming autonomous
+  Linear work, including standalone tickets. Write permissions stay global.
+- [Reviewers](preferences/reviewers.md) applies before shipping or reviewing
+  a specification or code. Explicit requests override the model defaults.
+
+Install the [MAAT core skills](https://github.com/maatcommunity/agent-skills)
+for each agent. These supply project-loop, ship, review-loop and council.
+In a fresh session ask which reviewers would handle a permissions change,
+or where a standalone ticket records a question. Request an explanation
+only, without starting delivery, reviews or Linear writes.
 
 ## Local setup
 
@@ -11,7 +28,9 @@ From the checkout, create links for the tools you use. These commands refuse to
 replace existing files.
 
 ```sh
-mkdir -p ~/.claude/rules ~/.codex ~/.gemini
+mkdir -p ~/.claude/rules ~/.codex ~/.gemini ~/.agents/preferences
+ln -s "$PWD/preferences/linear.md" ~/.agents/preferences/linear.md
+ln -s "$PWD/preferences/reviewers.md" ~/.agents/preferences/reviewers.md
 ln -s "$PWD/CLAUDE.md" ~/.claude/CLAUDE.md
 ln -s "$PWD/CLAUDE.md" ~/.codex/AGENTS.md
 ln -s "$PWD/CLAUDE.md" ~/.gemini/GEMINI.md

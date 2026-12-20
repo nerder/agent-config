@@ -20,6 +20,22 @@ class Fixtures(unittest.TestCase):
         for name in ('CLAUDE.md', 'rules/working-methods.md'):
             self.assertEqual((base / 'home/.claude' / name).read_bytes(), (ROOT / name).read_bytes())
 
+    def test_on_demand_preferences(self):
+        for agent, entry in [('codex', '.codex/AGENTS.md'), ('claude', '.claude/CLAUDE.md'),
+                             ('gemini', '.gemini/GEMINI.md')]:
+            with self.subTest(agent=agent):
+                base, _ = self.fixture('why', 'current', agent)
+                home = base / 'home'
+                rules = (home / entry).read_text()
+                self.assertIn('comment on in-scope tickets', rules)
+                self.assertIn('All other Linear', rules)
+                for name, detail in [('linear.md', 'NEEDS YOU'), ('reviewers.md', 'Gemini 4 Neon')]:
+                    path = '.agents/preferences/' + name
+                    self.assertIn('~/' + path, rules)
+                    self.assertNotIn(detail, rules)
+                    self.assertIn(detail, (home / path).read_text())
+                    self.assertEqual((home / path).read_bytes(), (ROOT / 'preferences' / name).read_bytes())
+
     def test_scenarios(self):
         for case in CASES:
             with self.subTest(case=case):
