@@ -8,7 +8,7 @@ Otherwise proceed independently.
 - Use project-loop for project or milestone delivery and ship for one ticket.
   Planning and read-only requests never start delivery.
 - On autonomous Linear work, read ~/.agents/preferences/linear.md at start and resume.
-- Before shipping or reviewing code or specs, read ~/.agents/preferences/reviewers.md.
+- Before shipping or performing any requested review, read ~/.agents/preferences/reviewers.md.
   Use fresh read-only sessions for independent reviews. Ask before replacing
   reviewers or reducing coverage.
 - If a required file or skill is unavailable, report it and pause only affected work.
