@@ -5,6 +5,8 @@ Answer questions without edits. Stay in scope. Ask only about material ambiguity
 Otherwise proceed independently.
 
 ## Workflows
+- When comparing designs, keep variants side by side. Only replace a variant
+  or apply it to other screens when asked.
 - Use project-loop for project or milestone delivery and ship for one ticket.
   Planning and read-only requests never start delivery.
 - On autonomous Linear work, read ~/.agents/preferences/linear.md at start and resume.
