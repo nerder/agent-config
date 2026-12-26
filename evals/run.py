@@ -97,7 +97,7 @@ def prepare(case, variant, agent):
             path.write_bytes((ROOT / 'CLAUDE.md').read_bytes())
             preferences = home / '.agents/preferences'
             preferences.mkdir(parents=True)
-            for name in ('linear.md', 'reviewers.md'):
+            for name in ('linear.md', 'reviewers.md', 'threads.md'):
                 (preferences / name).write_bytes((ROOT / 'preferences' / name).read_bytes())
         if agent == 'claude':
             (path.parent / 'rules').mkdir()

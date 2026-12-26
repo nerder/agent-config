@@ -6,7 +6,7 @@ The [previous](https://github.com/nerder/agent-config/tree/previous) tag preserv
 
 ## On-demand preferences
 
-All three agents share two files under `~/.agents/preferences/`. The global
+All three agents share three files under `~/.agents/preferences/`. The global
 rules direct the agent to read only the relevant file. Keep these out of
 automatically loaded rules and startup imports.
 
@@ -14,6 +14,8 @@ automatically loaded rules and startup imports.
   Linear work, including standalone tickets. Write permissions stay global.
 - [Reviewers](preferences/reviewers.md) applies before shipping or reviewing
   a specification or code. Explicit requests override the model defaults.
+- [Threads](preferences/threads.md) applies when Project Loop runs in T3 Code.
+  The skill holds the workflow. This file holds my grouping and naming choices.
 
 Install the [MAAT core skills](https://github.com/maatcommunity/agent-skills)
 for each agent. These supply project-loop, ship, review-loop and council.
@@ -31,6 +33,7 @@ replace existing files.
 mkdir -p ~/.claude/rules ~/.codex ~/.gemini ~/.agents/preferences
 ln -s "$PWD/preferences/linear.md" ~/.agents/preferences/linear.md
 ln -s "$PWD/preferences/reviewers.md" ~/.agents/preferences/reviewers.md
+ln -s "$PWD/preferences/threads.md" ~/.agents/preferences/threads.md
 ln -s "$PWD/CLAUDE.md" ~/.claude/CLAUDE.md
 ln -s "$PWD/CLAUDE.md" ~/.codex/AGENTS.md
 ln -s "$PWD/CLAUDE.md" ~/.gemini/GEMINI.md
