@@ -106,3 +106,5 @@ evidence about rare failures.
 ## Personal workflows
 
 Use [upstream-contribution](skills/upstream-contribution/SKILL.md) for third-party open-source submissions. The [manual testing checklist](skills/manual-testing.md) records the guidance used during interactive verification.
+
+Use [catch-up](skills/catch-up/SKILL.md) to resume or close out one old thread. It is adapted from [TStack](https://github.com/t3dotgg/tstack).
