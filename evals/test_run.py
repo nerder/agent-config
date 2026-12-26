@@ -29,7 +29,8 @@ class Fixtures(unittest.TestCase):
                 rules = (home / entry).read_text()
                 self.assertIn('comment on in-scope tickets', rules)
                 self.assertIn('All other Linear', rules)
-                for name, detail in [('linear.md', 'NEEDS YOU'), ('reviewers.md', 'Gemini 4 Neon')]:
+                for name, detail in [('linear.md', 'NEEDS YOU'), ('reviewers.md', 'Gemini 4 Neon'),
+                                     ('threads.md', 't3_thread_launch')]:
                     path = '.agents/preferences/' + name
                     self.assertIn('~/' + path, rules)
                     self.assertNotIn(detail, rules)

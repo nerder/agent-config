@@ -13,6 +13,9 @@ Otherwise proceed independently.
 - Before shipping or performing any requested review, read ~/.agents/preferences/reviewers.md.
   Use fresh read-only sessions for independent reviews. Ask before replacing
   reviewers or reducing coverage.
+- When project-loop runs in T3 Code, read ~/.agents/preferences/threads.md at
+  start and resume. Asking for project-loop delivery authorizes its worker
+  sessions and the messages between them.
 - If a required file or skill is unavailable, report it and pause only affected work.
 
 ## Safety
