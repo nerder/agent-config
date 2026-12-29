@@ -5,6 +5,9 @@ Answer questions without edits. Stay in scope. Ask only about material ambiguity
 Otherwise proceed independently.
 
 ## Workflows
+- "Artifact" or "artefact" always means a MAAT artifact on artifacts.maat.co.
+  Use the publish-artifact skill, even when other artifact tools are available.
+  Use a Claude artifact or ChatGPT site only when I name it explicitly.
 - When comparing designs, keep variants side by side. Only replace a variant
   or apply it to other screens when asked.
 - Use project-loop for project or milestone delivery and ship for one ticket.
