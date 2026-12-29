@@ -12,6 +12,12 @@ risk level differs. Use the same selected models on any focused recheck.
   council with GPT-6.3 Astra, Claude Fable 5.2 and Gemini 4 Neon in
   parallel at high reasoning effort.
 
+If a reviewer runs out of quota or credits, use Claude Opus 5.6 at xhigh in
+its place without asking, even when Opus wrote the change. Run it in a fresh
+session, keep it for any recheck and name the swap in the report. If a second
+Council reviewer runs out, or one is signed out or fails for another reason,
+ask me.
+
 Apply these model preferences to independent specification reviews too.
 Use the selected skill for isolation, findings, scoring and recheck limits.
 Allow at most one focused recheck after material fixes. Report unresolved

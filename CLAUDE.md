@@ -11,8 +11,8 @@ Otherwise proceed independently.
   Planning and read-only requests never start delivery.
 - On autonomous Linear work, read ~/.agents/preferences/linear.md at start and resume.
 - Before shipping or performing any requested review, read ~/.agents/preferences/reviewers.md.
-  Use fresh read-only sessions for independent reviews. Ask before replacing
-  reviewers or reducing coverage.
+  Use fresh read-only sessions for independent reviews. Ask before any reviewer
+  swap that file does not allow, and before reducing coverage.
 - When project-loop runs in T3 Code, read ~/.agents/preferences/threads.md at
   start and resume. Asking for project-loop delivery authorizes its worker
   sessions and the messages between them.
