@@ -17,6 +17,8 @@ its place without asking, even when Opus wrote the change. Run it in a fresh
 session, keep it for any recheck and name the swap in the report. If a second
 Council reviewer runs out, or one is signed out or fails for another reason,
 ask me.
+This is my standing approval for that swap when a skill says to ask before
+replacing a reviewer.
 
 Apply these model preferences to independent specification reviews too.
 Use the selected skill for isolation, findings, scoring and recheck limits.
